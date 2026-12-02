@@ -4,3 +4,4 @@
 # authors: MassActivity
 
 register_asset "stylesheets/common/location-map-picker.scss"
+register_asset "stylesheets/common/welcome-banner.scss"

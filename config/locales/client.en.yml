@@ -1,6 +1,9 @@
 en:
   js:
     mass_activity:
+      welcome_banner:
+        global_message: "Connect with people and projects around the world."
+        explore_map: "Explore Map / Nearby"
       location_map:
         loading: "Looking up the selected point..."
         no_address: "No address was found for this point. Try another location."

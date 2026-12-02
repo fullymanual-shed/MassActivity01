@@ -92,7 +92,7 @@ jobs:
                   cd: $home/plugins
                   cmd:
                     - git clone https://github.com/discourse/docker_manager.git
-                    - git clone https://github.com/merefield/discourse-locations.git
+                    - git clone https://github.com/Algorush/discourse-locations.git
                     - git clone https://github.com/fullymanual-shed/MassActivity01.git mass-activity-01
 
           run:
