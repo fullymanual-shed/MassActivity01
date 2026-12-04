@@ -1,6 +1,27 @@
 es:
   js:
     mass_activity:
-      welcome_banner:
-        global_message: "Conecta con personas y proyectos de todo el mundo."
-        explore_map: "Explora el mapa / Cerca de ti"
+      about:
+        nav_label: "Acerca de"
+        eyebrow: "Acerca de MassActivity"
+        title: "Los proyectos con propósito comienzan en comunidad."
+        intro: "Descubre proyectos locales, encuentra colaboradores y conecta con personas que quieren trabajar juntas en iniciativas significativas."
+        continue: "Continuar a MassActivity"
+        how_it_works_title: "¿Cómo funciona?"
+        discover_projects: "Descubre proyectos y solicitudes de colaboración."
+        explore_map: "Explora oportunidades en el mapa."
+        find_nearby: "Encuentra personas y proyectos cerca de ti."
+        publish_project: "Publica un proyecto o una solicitud de colaboración."
+        connect_discussions: "Conecta mediante debates públicos y respuestas."
+        get_started_title: "Cómo empezar"
+        step_latest: "Explora los proyectos y solicitudes más recientes."
+        step_map: "Consulta el mapa para descubrir oportunidades cercanas."
+        step_account: "Crea una cuenta para participar en la comunidad."
+        step_profile: "Completa tu perfil básico y añade tu ubicación."
+        step_publish: "Publica un proyecto o una solicitud de colaboración, o responde a una existente."
+        navigation_label: "Explorar MassActivity"
+        latest_link: "Proyectos recientes"
+        map_link: "Explorar el mapa"
+        signup_link: "Crear una cuenta"
+        create_link: "Publicar un proyecto"
+        persistence_error: "No se pudo guardar que has completado esta introducción. Activa el almacenamiento del navegador e inténtalo de nuevo."

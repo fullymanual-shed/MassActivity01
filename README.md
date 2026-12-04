@@ -13,10 +13,12 @@ The selected city and search radius are shown under the Horizon "New topic"
 button in the sidebar. Selecting the location opens the existing location
 editor.
 
-## Welcome banner
+## About page
 
-Adds a global community message and an "Explore Map / Nearby" call to action
-using Discourse's existing welcome-banner plugin outlets.
+Provides a localized MassActivity introduction at `/about`, adds it to the
+community sidebar, and directs first-time visitors from the homepage to the
+introduction. Anonymous completion is saved in browser storage; authenticated
+completion is saved to the user's account.
 
 ## Development
 

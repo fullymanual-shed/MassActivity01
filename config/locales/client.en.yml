@@ -1,9 +1,30 @@
 en:
   js:
     mass_activity:
-      welcome_banner:
-        global_message: "Connect with people and projects around the world."
-        explore_map: "Explore Map / Nearby"
+      about:
+        nav_label: "About"
+        eyebrow: "About MassActivity"
+        title: "Meaningful projects start together."
+        intro: "Discover local projects, find collaborators, and connect with people who want to work together on meaningful initiatives."
+        continue: "Continue to MassActivity"
+        how_it_works_title: "How does it work?"
+        discover_projects: "Discover projects and collaboration requests."
+        explore_map: "Explore opportunities on the map."
+        find_nearby: "Find people and projects nearby."
+        publish_project: "Publish a project or collaboration request."
+        connect_discussions: "Connect through public discussions and replies."
+        get_started_title: "How to get started"
+        step_latest: "Explore the latest projects and requests."
+        step_map: "Browse the map to discover nearby opportunities."
+        step_account: "Create an account to join the community."
+        step_profile: "Complete your basic profile and add your location."
+        step_publish: "Publish a project or collaboration request, or reply to an existing one."
+        navigation_label: "Explore MassActivity"
+        latest_link: "Latest projects"
+        map_link: "Explore the map"
+        signup_link: "Create an account"
+        create_link: "Publish a project"
+        persistence_error: "We couldn't save that you have completed this introduction. Please enable browser storage and try again."
       location_map:
         loading: "Looking up the selected point..."
         no_address: "No address was found for this point. Try another location."
